@@ -1,0 +1,22 @@
+# Секреты
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# PyInstaller
+desktop/build/
+desktop/dist/
+desktop/*.spec
+
+# Данные
+history.json
+
+# macOS
+.DS_Store
